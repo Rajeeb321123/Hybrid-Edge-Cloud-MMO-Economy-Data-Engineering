@@ -1,0 +1,7 @@
+streamlit==1.33.0
+pandas==2.2.1
+plotly==5.20.0
+azure-cosmos==4.5.1
+azure-storage-file-datalake==12.14.0
+python-dotenv==1.0.1
+pyspark==3.5.1
